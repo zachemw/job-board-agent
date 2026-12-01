@@ -597,6 +597,37 @@
           "is_new": true
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "new_count": 2,
+      "returning_count": 0,
+      "jobs": [
+        {
+          "id": "wwr:https://weworkremotely.com/remote-jobs/betterhelp-psychosociaal-counselor",
+          "title": "Psychosociaal Counselor",
+          "company": "BetterHelp",
+          "url": "https://weworkremotely.com/remote-jobs/betterhelp-psychosociaal-counselor",
+          "source": "We Work Remotely",
+          "score": 4,
+          "summary": "Remote online therapy counselor role with BetterHelp for their Netherlands/EU launch \u2014 Dutch-language position requiring qualified counselor/therapist credentials.",
+          "licenses": [
+            "Qualified counselor/therapist credentials (Netherlands)"
+          ],
+          "is_new": true
+        },
+        {
+          "id": "wwr:https://weworkremotely.com/remote-jobs/partners-behavioral-health-management-access-member-services-specialist-remote-nc",
+          "title": "ACCESS Member Services Specialist (Remote NC)",
+          "company": "Partners Behavioral Health Management",
+          "url": "https://weworkremotely.com/remote-jobs/partners-behavioral-health-management-access-member-services-specialist-remote-nc",
+          "source": "We Work Remotely",
+          "score": 3,
+          "summary": "Remote NC-based member services role helping individuals access behavioral health services; schedule is Mon/Tue/Fri/Sat 7am-5:30pm. Must reside in NC or within 40 miles of border.",
+          "licenses": [],
+          "is_new": true
+        }
+      ]
     }
   ]
 }
