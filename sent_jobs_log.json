@@ -628,6 +628,26 @@
           "is_new": true
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "new_count": 1,
+      "returning_count": 0,
+      "jobs": [
+        {
+          "id": "wwr:https://weworkremotely.com/remote-jobs/folio-telehealth-therapist-remote-maryland-license?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+          "title": "Telehealth Therapist (Remote, Maryland license)",
+          "company": "Folio",
+          "url": "https://weworkremotely.com/remote-jobs/folio-telehealth-therapist-remote-maryland-license?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+          "source": "We Work Remotely",
+          "score": 4,
+          "summary": "Remote telehealth therapist role with Allswell serving the LGBTQIA+ community, paying $50-70/hour flat-rate with caseload bonuses and no-show pay. Requires Maryland license.",
+          "licenses": [
+            "Maryland license required"
+          ],
+          "is_new": true
+        }
+      ]
     }
   ]
 }
