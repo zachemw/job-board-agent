@@ -648,6 +648,27 @@
           "is_new": true
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "new_count": 1,
+      "returning_count": 0,
+      "jobs": [
+        {
+          "id": "usajobs:CAZP-13143670-27-JTN",
+          "title": "Social Worker (Emergency Services Coordinator)",
+          "company": "Veterans Health Administration",
+          "url": "https://www.usajobs.gov:443/job/896871300",
+          "source": "USA Jobs",
+          "score": 4,
+          "summary": "Remote VA Social Worker providing mental health crisis and suicide intervention to Veterans, $89K\u2013$116K, with programmatic oversight of emergency services. Federal position with strong benefits.",
+          "licenses": [
+            "LCSW",
+            "MSW"
+          ],
+          "is_new": true
+        }
+      ]
     }
   ]
 }
